@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>SWAY — Your style, your rules.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+<header class="header">
+  <a class="logo" href="#inicio">SWAY<span>✦</span></a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+    <i></i><i></i>
+  </button>
+
+  <nav class="nav" id="nav">
+    <a class="nav-link active" href="#inicio">Início</a>
+    <a class="nav-link" href="#guarda-roupa">Meu guarda-roupa</a>
+    <a class="nav-link" href="#montar-look">Montar look</a>
+    <a class="nav-link" href="#stylist">Looks salvos</a>
+    <a class="nav-link" href="#quiz">Quiz de estilo</a>
+    <a class="nav-link" href="#espelho-amigo">Espelho Amigo</a>
+    <a class="nav-link" href="#sobre">Sobre</a>
+  </nav>
+
+  <a class="header-cta" href="#guarda-roupa">Começar <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-copy">
+      <p class="eyebrow"><span>✦</span> MODA · ESTILO · LIBERDADE</p>
+      <h1>Seu guarda-roupa.<br><em>Novas possibilidades.</em><br>Com o <strong>SWAY.</strong></h1>
+      <p class="hero-text">Monte looks incríveis com as roupas que você já tem, receba sugestões personalizadas e descubra seu estilo de verdade.</p>
+      <a class="btn btn-pink" href="#guarda-roupa">Começar agora <span>→</span></a>
+      <div class="hero-notes">
+        <span>♧ Use o que já tem</span>
+        <span>✧ Receba combinações</span>
+        <span>♡ Seja você</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-sticker">YOUR STYLE.<br>YOUR RULES.<b>♡</b></div>
+      <div class="hero-photo">
+        <img src="css/download.webp"> alt="Imagem de moda do SWAY">
+        <div class="photo-fallback"><span>SWAY</span><small>STYLE HAS NO RULES</small></div>
+      </div>
+      <span class="scribble scribble-one">✳</span>
+      <span class="scribble scribble-two">✦</span>
+    </div>
+  </section>
+
+  <section class="feature-strip" aria-label="Funcionalidades">
+    <a class="feature-card" href="#guarda-roupa">
+      <span class="feature-icon">♧</span>
+      <span><b>Meu guarda-roupa</b><small>Cadastre suas peças.</small></span>
+      <strong>↗</strong>
+    </a>
+    <a class="feature-card" href="#montar-look">
+      <span class="feature-icon">♙</span>
+      <span><b>Montar look</b><small>Combine suas roupas.</small></span>
+      <strong>↗</strong>
+    </a>
+    <a class="feature-card" href="#stylist">
+      <span class="feature-icon">✧</span>
+      <span><b>Looks salvos</b><small>Guarde suas combinações.</small></span>
+      <strong>↗</strong>
+    </a>
+    <a class="feature-card" href="#quiz">
+      <span class="feature-icon">◇</span>
+      <span><b>Quiz de estilo</b><small>Descubra sua vibe.</small></span>
+      <strong>↗</strong>
+    </a>
+    <a class="feature-card" href="#espelho-amigo">
+      <span class="feature-icon">♡</span>
+      <span><b>Espelho Amigo</b><small>Receba uma segunda opinião.</small></span>
+      <strong>↗</strong>
+    </a>
+  </section>
+
+  <section class="how-section" id="sobre">
+    <div class="section-intro">
+      <p class="eyebrow">SIMPLES ASSIM</p>
+      <h2>Como<br><em>funciona?</em></h2>
+      <p>Transforme seu guarda-roupa em novas possibilidades, sem precisar comprar mais roupas.</p>
+    </div>
+
+    <div class="steps-panel">
+      <article>
+        <b class="step-number">01</b>
+        <h3>Cadastre suas roupas</h3>
+        <p>Adicione fotos das peças que você já tem.</p>
+      </article>
+      <span class="step-arrow">→</span>
+      <article>
+        <b class="step-number">02</b>
+        <h3>Escolha o que usar</h3>
+        <p>Selecione as peças que deseja combinar.</p>
+      </article>
+      <span class="step-arrow">→</span>
+      <article>
+        <b class="step-number">03</b>
+        <h3>Receba combinações</h3>
+        <p>Veja ideias para montar seu visual.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="workspace section" id="guarda-roupa">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">SEU ESPAÇO, SUAS REGRAS</p>
+        <h2>Meu <em>guarda-roupa.</em></h2>
+        <p>Adicione suas peças para começar a criar com o que já existe no seu armário.</p>
+      </div>
+      <span class="count-pill" id="pieceCount">0 peças</span>
+    </div>
+
+    <form class="add-form panel" id="pieceForm">
+      <div class="form-title">
+        <span class="pink-icon">＋</span>
+        <div>
+          <h3>Adicionar uma peça</h3>
+          <p>Cadastre uma roupa ou acessório do seu armário.</p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <label class="upload-box" for="pieceImage">
+          <span class="upload-symbol">＋</span>
+          <b>Adicionar foto</b>
+          <small>JPG, PNG ou WEBP</small>
+          <img id="imagePreview" alt="Prévia da peça">
+        </label>
+
+        <input id="pieceImage" type="file" accept="image/*" hidden>
+
+        <div class="fields">
+          <label>Nome da peça
+            <input id="pieceName" required maxlength="50" placeholder="Ex.: Calça jeans wide leg">
+          </label>
+
+          <div class="two-fields">
+            <label>Categoria
+              <select id="pieceCategory">
+                <option>Blusa</option>
+                <option>Calça</option>
+                <option>Saia</option>
+                <option>Vestido</option>
+                <option>Calçado</option>
+                <option>Terceira peça</option>
+                <option>Acessório</option>
+              </select>
+            </label>
+
+            <label>Cor
+              <input id="pieceColor" maxlength="25" placeholder="Ex.: Preto">
+            </label>
+          </div>
+
+          <label>Estilo (opcional)
+            <select id="pieceStyle">
+              <option value="">Qualquer estilo</option>
+              <option>Streetwear</option>
+              <option>Baddie</option>
+              <option>Casual</option>
+              <option>Minimalista</option>
+              <option>Clássico</option>
+              <option>Romântico</option>
+            </select>
+          </label>
+
+          <button class="btn btn-pink" type="submit">Salvar no meu armário <span>＋</span></button>
+        </div>
+      </div>
+    </form>
+
+    <div class="wardrobe-toolbar">
+      <div>
+        <h3>Suas peças <span id="wardrobeSubcount">— 0</span></h3>
+        <p>Selecione as peças para montar um look.</p>
+      </div>
+
+      <select id="categoryFilter" aria-label="Filtrar categoria">
+        <option value="Todas">Todas as categorias</option>
+        <option>Blusa</option>
+        <option>Calça</option>
+        <option>Saia</option>
+        <option>Vestido</option>
+        <option>Calçado</option>
+        <option>Terceira peça</option>
+        <option>Acessório</option>
+      </select>
+    </div>
+
+    <div class="wardrobe-grid" id="wardrobeGrid">
+      <div class="empty-state">
+        <span>♧</span>
+        <h3>Seu armário começa aqui</h3>
+        <p>Adicione fotos das suas roupas e monte combinações com elas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="styling section" id="montar-look">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">VOCÊ NO COMANDO</p>
+        <h2>Monte seu <em>look.</em></h2>
+        <p>Escolha primeiro as peças que quer usar. O SWAY ajuda com o restante.</p>
+      </div>
+    </div>
+
+    <div class="styling-layout">
+      <div class="panel selection-panel">
+        <div class="form-title">
+          <span class="pink-icon">01</span>
+          <div>
+            <h3>Suas escolhas</h3>
+            <p>Marque as peças que quer incluir.</p>
+          </div>
+        </div>
+
+        <div class="selected-list" id="selectedList">
+          <p class="muted">Suas peças cadastradas aparecerão aqui para seleção.</p>
+        </div>
+
+        <div class="selection-footer">
+          <span id="selectedCount">0 selecionadas</span>
+          <button class="text-button" id="clearSelection" type="button">Limpar seleção</button>
+        </div>
+      </div>
+
+      <div class="panel preference-panel">
+        <div class="form-title">
+          <span class="pink-icon">02</span>
+          <div>
+            <h3>Conte o que você procura</h3>
+            <p>Personalize a sugestão do seu jeito.</p>
+          </div>
+        </div>
+
+        <label>Para qual ocasião?
+          <select id="occasion">
+            <option value="Dia a dia">Dia a dia</option>
+            <option value="Escola ou faculdade">Escola ou faculdade</option>
+            <option value="Passeio">Passeio</option>
+            <option value="Festa ou evento">Festa ou evento</option>
+            <option value="Trabalho">Trabalho</option>
+            <option value="Encontro">Encontro</option>
+          </select>
+        </label>
+
+        <label>Qual vibe você quer transmitir?
+          <select id="lookVibe">
+            <option value="Swag e urbana">Swag e urbana</option>
+            <option value="Básica e confortável">Básica e confortável</option>
+            <option value="Elegante">Elegante</option>
+            <option value="Ousada e marcante">Ousada e marcante</option>
+            <option value="Delicada">Delicada</option>
+            <option value="Criativa">Criativa</option>
+          </select>
+        </label>
+
+        <label>Estilo que combina com você
+          <select id="lookStyle">
+            <option>Meu estilo é livre</option>
+            <option>Streetwear</option>
+            <option>Baddie</option>
+            <option>Casual</option>
+            <option>Minimalista</option>
+            <option>Clássico</option>
+            <option>Romântico</option>
+          </select>
+        </label>
+
+        <button class="btn btn-pink full-btn" id="generateLook" type="button">Gerar look automático <span>✦</span></button>
+        <button class="small-btn manual-generate" id="generateSelectedLook" type="button">Usar somente as peças selecionadas</button>
+      </div>
+    </div>
+
+    <div class="result-panel panel" id="lookResult" aria-live="polite">
+      <div class="result-placeholder">
+        <span>✧</span>
+        <h3>Seu próximo look começa com você.</h3>
+        <p>Selecione suas peças e crie uma combinação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiz-section section" id="quiz">
+    <div class="quiz-copy">
+      <p class="eyebrow">STYLE CHECK</p>
+      <h2>Qual é a sua <em>vibe?</em></h2>
+      <p>Descubra seu perfil fashion e receba ideias que conversam com sua personalidade.</p>
+      <button class="btn btn-pink" id="startQuiz" type="button">Fazer o quiz <span>→</span></button>
+    </div>
+
+    <div class="quiz-card">
+      <span class="quiz-star">✦</span>
+      <b>STYLE IS<br>PERSONAL.</b>
+      <small>Não existe jeito certo de ser você.</small>
+    </div>
+  </section>
+
+  <section class="section mirror-section" id="espelho-amigo">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">UMA SEGUNDA OPINIÃO, SEM JULGAMENTOS</p>
+        <h2>Espelho <em>Amigo.</em></h2>
+        <p>Mostre seu look, conte um pouquinho sobre ele e receba sugestões para ajustar os detalhes sem perder sua personalidade.</p>
+      </div>
+    </div>
+
+    <div class="mirror-layout">
+      <form class="panel mirror-form" id="mirrorForm">
+        <div class="form-title">
+          <span class="pink-icon">♡</span>
+          <div>
+            <h3>Vamos olhar esse look?</h3>
+            <p>Envie uma foto e conte como você montou a combinação.</p>
+          </div>
+        </div>
+
+        <label class="mirror-upload" for="mirrorImage">
+          <span class="mirror-upload-icon">＋</span>
+          <b>Adicionar foto do look</b>
+          <small>JPG, PNG ou WEBP · até 10 MB</small>
+          <img id="mirrorPreview" alt="Prévia do look enviado">
+        </label>
+
+        <input id="mirrorImage" type="file" accept="image/*" hidden>
+
+        <label>Quais peças você está usando?
+          <textarea id="mirrorPieces" rows="3" maxlength="350" placeholder="Ex.: camiseta preta, calça jeans larga e tênis branco..." required></textarea>
+        </label>
+
+        <div class="mirror-fields-row">
+          <label>Para qual ocasião?
+            <select id="mirrorOccasion">
+              <option>Dia a dia</option>
+              <option>Escola ou faculdade</option>
+              <option>Passeio</option>
+              <option>Festa ou evento</option>
+              <option>Trabalho</option>
+              <option>Encontro</option>
+            </select>
+          </label>
+
+          <label>Qual vibe você quer?
+            <select id="mirrorVibe">
+              <option>Swag e urbana</option>
+              <option>Básica e confortável</option>
+              <option>Elegante</option>
+              <option>Ousada e marcante</option>
+              <option>Delicada</option>
+              <option>Criativa</option>
+            </select>
+          </label>
+        </div>
+
+        <label>O que você gostaria de melhorar?
+          <textarea id="mirrorGoal" rows="2" maxlength="250" placeholder="Ex.: queria deixar mais estiloso, mas sem trocar a calça..."></textarea>
+        </label>
+
+        <button class="btn btn-pink full-btn" type="submit">Quero uma opinião <span>✦</span></button>
+
+        <p class="mirror-disclaimer">A foto aparece como referência visual. Nesta versão, as sugestões são geradas com base nas informações preenchidas, e não por uma análise automática da imagem.</p>
+      </form>
+
+      <div class="panel mirror-result" id="mirrorResult" aria-live="polite">
+        <div class="result-placeholder">
+          <span>♡</span>
+          <h3>Seu look merece uma segunda opinião.</h3>
+          <p>Envie a foto e preencha os detalhes para receber sugestões gentis e práticas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section saved-section" id="stylist">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">SEUS FAVORITOS</p>
+        <h2>Looks <em>salvos.</em></h2>
+        <p>Guarde as combinações que você mais curtir.</p>
+      </div>
+    </div>
+    <div id="savedLooks" class="saved-grid">
+      <p class="muted">Você ainda não salvou nenhum look.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#inicio">SWAY<span>✦</span></a>
+  <p>YOUR STYLE. YOUR RULES.</p>
+  <a href="#inicio">Voltar ao topo ↑</a>
+</footer>
+
+<dialog id="quizDialog" class="modal">
+  <form method="dialog" class="modal-top">
+    <span class="eyebrow">STYLE QUIZ · SWAY</span>
+    <button class="close-modal" aria-label="Fechar">×</button>
+  </form>
+
+  <div id="quizContent">
+    <h2>Vamos descobrir sua vibe?</h2>
+    <p>Responda rapidinho e encontre uma direção de estilo para explorar.</p>
+
+    <label>1. Qual visual mais chama sua atenção?
+      <select id="quizStyle">
+        <option>Streetwear</option>
+        <option>Baddie</option>
+        <option>Casual</option>
+        <option>Minimalista</option>
+        <option>Clássico</option>
+        <option>Romântico</option>
+        <option>Gosto de misturar</option>
+      </select>
+    </label>
+
+    <label>2. Como você quer se sentir com seu look?
+      <select id="quizFeeling">
+        <option>Confiante</option>
+        <option>Confortável</option>
+        <option>Elegante</option>
+        <option>Ousada</option>
+        <option>Autêntica</option>
+      </select>
+    </label>
+
+    <label>3. O que não pode faltar?
+      <select id="quizMust">
+        <option>Tênis e peças urbanas</option>
+        <option>Acessórios marcantes</option>
+        <option>Peças básicas versáteis</option>
+        <option>Cores e estampas</option>
+        <option>Peças clássicas</option>
+      </select>
+    </label>
+
+    <button class="btn btn-pink full-btn" id="submitQuiz" type="button">Ver meu resultado ✦</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+
+const STORAGE_KEY = "sway-wardrobe-v1";
+const SAVED_KEY = "sway-saved-looks-v1";
+
+let pieces = readStore(STORAGE_KEY, []);
+let savedLooks = readStore(SAVED_KEY, []);
+let selectedIds = new Set();
+let currentImage = "";
+let mirrorPhotoUrl = "";
+let toastTimer;
+
+function readStore(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function persist() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(pieces));
+    localStorage.setItem(SAVED_KEY, JSON.stringify(savedLooks));
+    return true;
+  } catch (error) {
+    console.error("Erro ao salvar:", error);
+    notify("Não foi possível salvar. Tente usar fotos menores.");
+    return false;
+  }
+}
+
+function notify(message) {
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[c]));
+}
+
+function makeId() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+}
+
+async function optimizeImage(file) {
+  const url = URL.createObjectURL(file);
+
+  try {
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+
+    const maxSide = 1400;
+    const scale = Math.min(1, maxSide / Math.max(image.naturalWidth, image.naturalHeight));
+
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+    canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+
+    const context = canvas.getContext("2d");
+    context.imageSmoothingEnabled = true;
+    context.imageSmoothingQuality = "high";
+    context.drawImage(image, 0, 0, canvas.width, canvas.height);
+
+    return canvas.toDataURL("image/jpeg", 0.88);
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
+// Cadastro de roupas
+const imageInput = document.getElementById("pieceImage");
+
+imageInput.addEventListener("change", async () => {
+  const file = imageInput.files?.[0];
+  if (!file) return;
+
+  if (!file.type.startsWith("image/")) {
+    notify("Escolha um arquivo de imagem.");
+    imageInput.value = "";
+    return;
+  }
+
+  if (file.size > 12 * 1024 * 1024) {
+    notify("Escolha uma foto de até 12 MB.");
+    imageInput.value = "";
+    return;
+  }
+
+  try {
+    currentImage = await optimizeImage(file);
+    const preview = document.getElementById("imagePreview");
+    preview.src = currentImage;
+    preview.style.display = "block";
+
+    document.querySelector(".upload-symbol").style.display = "none";
+    document.querySelector(".upload-box b").style.display = "none";
+    document.querySelector(".upload-box small").style.display = "none";
+  } catch (error) {
+    console.error(error);
+    notify("Não foi possível abrir essa foto. Tente outra imagem.");
+    imageInput.value = "";
+  }
+});
+
+document.getElementById("pieceForm").addEventListener("submit", event => {
+  event.preventDefault();
+
+  const name = document.getElementById("pieceName").value.trim();
+  if (!name) {
+    notify("Digite o nome da peça.");
+    return;
+  }
+
+  pieces.unshift({
+    id: makeId(),
+    name,
+    category: document.getElementById("pieceCategory").value,
+    color: document.getElementById("pieceColor").value.trim(),
+    style: document.getElementById("pieceStyle").value,
+    image: currentImage
+  });
+
+  if (!persist()) return;
+
+  renderPieces();
+  renderSelection();
+  event.target.reset();
+  currentImage = "";
+
+  const preview = document.getElementById("imagePreview");
+  preview.src = "";
+  preview.style.display = "none";
+
+  document.querySelector(".upload-symbol").style.display = "";
+  document.querySelector(".upload-box b").style.display = "";
+  document.querySelector(".upload-box small").style.display = "";
+
+  notify("Peça adicionada ao seu guarda-roupa!");
+});
+
+function renderPieces() {
+  const grid = document.getElementById("wardrobeGrid");
+  const filter = document.getElementById("categoryFilter").value;
+  const shown = pieces.filter(p => filter === "Todas" || p.category === filter);
+
+  document.getElementById("pieceCount").textContent =
+    `${pieces.length} ${pieces.length === 1 ? "peça" : "peças"}`;
+
+  document.getElementById("wardrobeSubcount").textContent = `— ${pieces.length}`;
+
+  if (!shown.length) {
+    grid.innerHTML = `
+      <div class="empty-state">
+        <span>♧</span>
+        <h3>${pieces.length ? "Nenhuma peça nessa categoria" : "Seu armário começa aqui"}</h3>
+        <p>${pieces.length ? "Escolha outra categoria no filtro." : "Adicione fotos das suas roupas e monte combinações com elas."}</p>
+      </div>`;
+    return;
+  }
+
+  grid.innerHTML = shown.map(p => `
+    <article class="piece-card">
+      <button class="delete-piece" data-delete="${p.id}" aria-label="Excluir ${escapeHTML(p.name)}">×</button>
+      <div class="piece-image">
+        ${p.image ? `<img src="${p.image}" alt="${escapeHTML(p.name)}">` : "♧"}
+      </div>
+      <div class="piece-info">
+        <b>${escapeHTML(p.name)}</b>
+        <small>${escapeHTML(p.category)}${p.color ? " · " + escapeHTML(p.color) : ""}</small>
+        <div class="piece-actions">
+          <button class="small-btn ${selectedIds.has(p.id) ? "selected" : ""}" data-select="${p.id}">
+            ${selectedIds.has(p.id) ? "✓ Selecionada" : "+ Selecionar"}
+          </button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  grid.querySelectorAll("[data-delete]").forEach(button => {
+    button.addEventListener("click", () => {
+      const id = button.dataset.delete;
+      pieces = pieces.filter(p => p.id !== id);
+      selectedIds.delete(id);
+      persist();
+      renderPieces();
+      renderSelection();
+      notify("Peça removida.");
+    });
+  });
+
+  grid.querySelectorAll("[data-select]").forEach(button => {
+    button.addEventListener("click", () => toggleSelection(button.dataset.select));
+  });
+}
+
+function toggleSelection(id) {
+  if (selectedIds.has(id)) selectedIds.delete(id);
+  else selectedIds.add(id);
+
+  renderPieces();
+  renderSelection();
+}
+
+function renderSelection() {
+  const box = document.getElementById("selectedList");
+  const selected = pieces.filter(p => selectedIds.has(p.id));
+
+  document.getElementById("selectedCount").textContent =
+    `${selected.length} selecionada${selected.length === 1 ? "" : "s"}`;
+
+  if (!selected.length) {
+    box.innerHTML = '<p class="muted">Marque as peças do seu guarda-roupa que quer usar.</p>';
+    return;
+  }
+
+  box.innerHTML = selected.map(p => `
+    <div class="selected-row">
+      ${p.image ? `<img src="${p.image}" alt="">` : '<span class="selected-thumb">♧</span>'}
+      <div>
+        <b>${escapeHTML(p.name)}</b>
+        <small>${escapeHTML(p.category)}</small>
+      </div>
+      <button class="small-btn" data-unselect="${p.id}">Retirar</button>
+    </div>
+  `).join("");
+
+  box.querySelectorAll("[data-unselect]").forEach(button => {
+    button.addEventListener("click", () => toggleSelection(button.dataset.unselect));
+  });
+}
+
+document.getElementById("categoryFilter").addEventListener("change", renderPieces);
+
+document.getElementById("clearSelection").addEventListener("click", () => {
+  selectedIds.clear();
+  renderPieces();
+  renderSelection();
+  notify("Seleção limpa.");
+});
+
+// Sugestões de combinação
+function generateAdvice(items, occasion, vibe) {
+  const categories = new Set(items.map(p => p.category));
+  const missing = [];
+
+  if (!categories.has("Calçado")) missing.push("um calçado que combine com a proposta");
+  if (!categories.has("Acessório")) missing.push("um acessório para dar acabamento");
+
+  if (!categories.has("Terceira peça") &&
+      ["Passeio", "Festa ou evento", "Encontro"].includes(occasion)) {
+    missing.push("uma terceira peça, se quiser criar camadas");
+  }
+
+  const colors = items.map(p => p.color).filter(Boolean);
+
+  const colorLine = colors.length > 1
+    ? `As cores cadastradas (${colors.join(", ")}) podem funcionar como ponto de partida. Observe se elas conversam entre si.`
+    : "Use a cor da peça principal como referência para escolher os complementos.";
+
+  const vibeLine = {
+    "Swag e urbana": "Para uma pegada swag, experimente brincar com proporções, sobreposições e um acessório de destaque.",
+    "Básica e confortável": "Para um visual confortável, mantenha a combinação prática e escolha um calçado que acompanhe sua rotina.",
+    "Elegante": "Para um resultado elegante, aposte em equilíbrio, peças bem coordenadas e poucos acessórios.",
+    "Ousada e marcante": "Para um visual marcante, escolha um ponto de destaque e deixe o restante do look valorizar essa peça.",
+    "Delicada": "Para uma proposta delicada, experimente acessórios sutis e uma combinação de cores harmoniosa.",
+    "Criativa": "Para um look criativo, misture texturas ou estilos e mantenha algum elemento conectando as peças."
+  }[vibe] || "Misture as peças de um jeito que tenha a ver com você.";
+
+  return { missing, colorLine, vibeLine };
+}
+
+function buildLookResult(items, occasion, vibe, style, sourceLabel) {
+  const advice = generateAdvice(items, occasion, vibe);
+  const result = document.getElementById("lookResult");
+  const id = makeId();
+  const savedItems = items.map(p => ({
+    name: p.name,
+    category: p.category,
+    image: p.image || ""
+  }));
+
+  const categoryIcons = {
+    "Blusa": "♧",
+    "Calça": "▤",
+    "Saia": "✧",
+    "Vestido": "♢",
+    "Calçado": "⌁",
+    "Terceira peça": "▧",
+    "Acessório": "✦"
+  };
+
+  result.innerHTML = `
+    <div class="result-look">
+      <div class="result-copy">
+        <p class="eyebrow">SUGESTÃO SWAY · ${escapeHTML(sourceLabel)}</p>
+        <h3>Seu look, suas regras.</h3>
+        <p>Uma combinação criada com as peças do seu guarda-roupa.</p>
+        <div class="result-tags">
+          <span class="tag">${escapeHTML(occasion)}</span>
+          <span class="tag">${escapeHTML(vibe)}</span>
+          <span class="tag">${escapeHTML(style)}</span>
+        </div>
+        <p>${escapeHTML(advice.vibeLine)}</p>
+        <p>${escapeHTML(advice.colorLine)}</p>
+        ${advice.missing.length
+          ? `<p><b>Se quiser completar:</b> ${escapeHTML(advice.missing.join("; "))}. Você pode usar algo que já tenha.</p>`
+          : "<p>Agora é só ajustar os detalhes para deixar a combinação com a sua cara.</p>"}
+      </div>
+
+      <div class="look-preview-wrap">
+        <div class="look-preview-heading">
+          <div>
+            <p class="eyebrow">LOOK MONTADO</p>
+            <h3>Veja sua combinação</h3>
+          </div>
+          <span class="look-count">${items.length} ${items.length === 1 ? "peça" : "peças"}</span>
+        </div>
+
+        <div class="look-preview-stage">
+          ${items.map(p => `
+            <article class="look-preview-card">
+              <div class="look-preview-image">
+                ${p.image
+                  ? `<img src="${p.image}" alt="Foto da peça ${escapeHTML(p.name)}">`
+                  : `<span class="look-no-photo">${categoryIcons[p.category] || "✦"}<small>Adicione uma foto</small></span>`}
+              </div>
+              <div class="look-preview-caption">
+                <b>${escapeHTML(p.name)}</b>
+                <small>${escapeHTML(p.category)}</small>
+              </div>
+            </article>
+          `).join("")}
+        </div>
+
+        <p class="look-preview-note">A prévia reúne as fotos reais que você cadastrou. Para uma montagem mais completa, adicione uma foto em cada peça.</p>
+
+        <div class="result-actions">
+          <button class="btn btn-pink" id="saveThisLook" type="button">♡ Salvar look</button>
+          <button class="small-btn" id="editSelection" type="button">Editar guarda-roupa</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  result.querySelectorAll(".look-preview-image img").forEach(img => {
+    img.addEventListener("error", () => {
+      img.closest(".look-preview-image").innerHTML =
+        '<span class="look-no-photo">✦<small>Foto indisponível</small></span>';
+    }, { once: true });
+  });
+
+  document.getElementById("saveThisLook").addEventListener("click", () => {
+    savedLooks.unshift({
+      id,
+      items: savedItems,
+      occasion,
+      vibe,
+      style,
+      created: new Date().toLocaleDateString("pt-BR")
+    });
+
+    if (persist()) {
+      renderSaved();
+      notify("Look salvo nos seus favoritos!");
+    }
+  });
+
+  document.getElementById("editSelection").addEventListener("click", () => {
+    document.getElementById("guarda-roupa").scrollIntoView({ behavior: "smooth" });
+  });
+
+  result.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function chooseRandom(list) {
+  return list[Math.floor(Math.random() * list.length)];
+}
+
+function generateAutomaticLook() {
+  if (!pieces.length) {
+    notify("Adicione algumas roupas ao seu guarda-roupa primeiro.");
+    document.getElementById("guarda-roupa").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+
+  const occasion = document.getElementById("occasion").value;
+  const vibe = document.getElementById("lookVibe").value;
+  const style = document.getElementById("lookStyle").value;
+
+  const styleFiltered = pieces.filter(p =>
+    !p.style || style === "Meu estilo é livre" ||
+    p.style.toLowerCase() === style.toLowerCase()
+  );
+
+  const pool = styleFiltered.length ? styleFiltered : pieces;
+  const byCategory = category => pool.filter(p => p.category === category);
+
+  const dresses = byCategory("Vestido");
+  const tops = byCategory("Blusa");
+  const bottoms = [...byCategory("Calça"), ...byCategory("Saia")];
+  const shoes = byCategory("Calçado");
+  const layers = byCategory("Terceira peça");
+  const accessories = byCategory("Acessório");
+
+  const outfit = [];
+
+  if (dresses.length && (!tops.length || Math.random() < 0.28)) {
+    outfit.push(chooseRandom(dresses));
+  } else {
+    if (tops.length) outfit.push(chooseRandom(tops));
+    if (bottoms.length) outfit.push(chooseRandom(bottoms));
+  }
+
+  if (shoes.length) outfit.push(chooseRandom(shoes));
+  if (layers.length && Math.random() < 0.58) outfit.push(chooseRandom(layers));
+  if (accessories.length && Math.random() < 0.72) outfit.push(chooseRandom(accessories));
+
+  if (outfit.length < 2) {
+    const remaining = pool.filter(p => !outfit.some(item => item.id === p.id));
+
+    while (outfit.length < Math.min(3, pool.length) && remaining.length) {
+      const next = chooseRandom(remaining);
+      outfit.push(next);
+      remaining.splice(remaining.findIndex(p => p.id === next.id), 1);
+    }
+  }
+
+  if (outfit.length < 2) {
+    notify("Cadastre pelo menos duas peças diferentes para gerar uma combinação.");
+    document.getElementById("guarda-roupa").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+
+  selectedIds = new Set(outfit.map(p => p.id));
+  renderPieces();
+  renderSelection();
+  buildLookResult(outfit, occasion, vibe, style, "LOOK GERADO AUTOMATICAMENTE");
+}
+
+document.getElementById("generateLook").addEventListener("click", generateAutomaticLook);
+
+document.getElementById("generateSelectedLook").addEventListener("click", () => {
+  const items = pieces.filter(p => selectedIds.has(p.id));
+
+  if (!items.length) {
+    notify("Selecione pelo menos uma peça do seu guarda-roupa.");
+    document.getElementById("guarda-roupa").scrollIntoView({ behavior: "smooth" });
+    return;
+  }
+
+  buildLookResult(
+    items,
+    document.getElementById("occasion").value,
+    document.getElementById("lookVibe").value,
+    document.getElementById("lookStyle").value,
+    "COM SUAS PEÇAS SELECIONADAS"
+  );
+});
+
+// Looks salvos
+function renderSaved() {
+  const box = document.getElementById("savedLooks");
+
+  if (!savedLooks.length) {
+    box.innerHTML = '<p class="muted">Você ainda não salvou nenhum look.</p>';
+    return;
+  }
+
+  box.innerHTML = savedLooks.map(s => `
+    <article class="saved-card">
+      <span class="eyebrow">SWAY OUTFIT</span>
+      <h3>${escapeHTML(s.vibe)} · ${escapeHTML(s.occasion)}</h3>
+      <p>${s.items.map(i => escapeHTML(i.name)).join(" + ")}</p>
+      <small class="muted">${escapeHTML(s.created || "")}</small>
+      <div class="piece-actions">
+        <button class="small-btn" data-remove-saved="${s.id}">Remover favorito</button>
+      </div>
+    </article>
+  `).join("");
+
+  box.querySelectorAll("[data-remove-saved]").forEach(button => {
+    button.addEventListener("click", () => {
+      savedLooks = savedLooks.filter(s => s.id !== button.dataset.removeSaved);
+      persist();
+      renderSaved();
+      notify("Favorito removido.");
+    });
+  });
+}
+
+// Espelho Amigo
+const mirrorImageInput = document.getElementById("mirrorImage");
+
+mirrorImageInput.addEventListener("change", () => {
+  const file = mirrorImageInput.files?.[0];
+  if (!file) return;
+
+  if (!file.type.startsWith("image/")) {
+    notify("Escolha uma imagem para mostrar seu look.");
+    mirrorImageInput.value = "";
+    return;
+  }
+
+  if (file.size > 10 * 1024 * 1024) {
+    notify("Escolha uma foto de até 10 MB.");
+    mirrorImageInput.value = "";
+    return;
+  }
+
+  if (mirrorPhotoUrl) URL.revokeObjectURL(mirrorPhotoUrl);
+
+  mirrorPhotoUrl = URL.createObjectURL(file);
+
+  const preview = document.getElementById("mirrorPreview");
+  preview.src = mirrorPhotoUrl;
+  preview.style.display = "block";
+
+  document.querySelector(".mirror-upload-icon").style.display = "none";
+  document.querySelector(".mirror-upload b").style.display = "none";
+  document.querySelector(".mirror-upload small").style.display = "none";
+});
+
+document.getElementById("mirrorForm").addEventListener("submit", event => {
+  event.preventDefault();
+
+  const piecesText = document.getElementById("mirrorPieces").value.trim();
+  const goal = document.getElementById("mirrorGoal").value.trim();
+  const occasion = document.getElementById("mirrorOccasion").value;
+  const vibe = document.getElementById("mirrorVibe").value;
+
+  if (!mirrorPhotoUrl) {
+    notify("Adicione uma foto do seu look primeiro.");
+    return;
+  }
+
+  if (!piecesText) {
+    notify("Conte quais peças você está usando.");
+    document.getElementById("mirrorPieces").focus();
+    return;
+  }
+
+  const vibeTips = {
+    "Swag e urbana": "Para reforçar a vibe swag, experimente brincar com uma sobreposição, um acessório marcante ou um tênis que converse com as peças.",
+    "Básica e confortável": "Para manter o conforto com personalidade, escolha um detalhe de destaque — como uma bolsa, um cinto ou um acessório — sem complicar a combinação.",
+    "Elegante": "Para uma proposta elegante, observe o equilíbrio entre as peças e aposte em acabamentos simples, acessórios coordenados e uma terceira peça se fizer sentido.",
+    "Ousada e marcante": "Para deixar a combinação mais marcante, escolha um ponto de destaque e deixe o restante do look equilibrar essa informação.",
+    "Delicada": "Para uma proposta delicada, você pode trabalhar acessórios menores, texturas diferentes ou uma sobreposição leve.",
+    "Criativa": "Para uma proposta criativa, experimente misturar texturas ou uma cor de destaque. Repetir uma cor em dois pontos do look ajuda a conectar a combinação."
+  };
+
+  const occasionTips = {
+    "Dia a dia": "Para o dia a dia, vale priorizar liberdade de movimento e peças em que você se sinta confortável.",
+    "Escola ou faculdade": "Para escola ou faculdade, pense em praticidade e conforto, sem abrir mão dos detalhes que representam seu estilo.",
+    "Passeio": "Para um passeio, um acessório ou uma terceira peça pode mudar a proposta sem exigir um look totalmente novo.",
+    "Festa ou evento": "Para uma festa ou evento, escolha um elemento principal para chamar atenção e construa o restante em volta dele.",
+    "Trabalho": "Para o trabalho, considere o ambiente e mantenha a combinação confortável e adequada ao contexto.",
+    "Encontro": "Para um encontro, priorize uma combinação em que você se sinta à vontade e que tenha a sua personalidade."
+  };
+
+  const improvement = goal
+    ? `Você comentou que quer: “${escapeHTML(goal)}”. Minha sugestão é começar por esse detalhe e testar uma mudança de cada vez, sem substituir tudo.`
+    : "Se estiver em dúvida, teste primeiro um acessório ou uma terceira peça. Uma mudança pequena já pode dar outra leitura ao visual.";
+
+  const result = document.getElementById("mirrorResult");
+
+  result.innerHTML = `
+    <div class="mirror-feedback">
+      <p class="eyebrow">ESPELHO AMIGO · SWAY</p>
+      <h3>Vamos valorizar sua ideia. ♡</h3>
+      <img class="mirror-result-photo" src="${mirrorPhotoUrl}" alt="Foto do look enviado">
+      <div class="result-tags">
+        <span class="tag">${escapeHTML(occasion)}</span>
+        <span class="tag">${escapeHTML(vibe)}</span>
+      </div>
+      <h4>O que eu levaria em conta</h4>
+      <p>Você descreveu: <b>${escapeHTML(piecesText)}</b>. Essa é a base do seu look — não precisa mudar tudo para experimentar uma nova proposta.</p>
+      <h4>Uma ideia para testar</h4>
+      <p>${vibeTips[vibe]}</p>
+      <p>${occasionTips[occasion]}</p>
+      <p>${improvement}</p>
+      <div class="mirror-kind-note">♡ O mais importante é você gostar de como se expressa. Use as sugestões como inspiração, não como regra.</div>
+    </div>
+  `;
+
+  result.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+// Quiz de estilo
+const quizDialog = document.getElementById("quizDialog");
+
+document.getElementById("startQuiz").addEventListener("click", () => {
+  quizDialog.showModal();
+});
+
+document.getElementById("submitQuiz").addEventListener("click", () => {
+  const style = document.getElementById("quizStyle").value;
+  const feeling = document.getElementById("quizFeeling").value;
+  const must = document.getElementById("quizMust").value;
+
+  document.getElementById("quizContent").innerHTML = `
+    <p class="eyebrow">SEU RESULTADO SWAY</p>
+    <h2>${escapeHTML(style)} energy ✦</h2>
+    <p>Você pode explorar o estilo ${escapeHTML(style.toLowerCase())}, buscando looks que transmitam ${escapeHTML(feeling.toLowerCase())}.</p>
+    <p>Seu toque especial: ${escapeHTML(must.toLowerCase())}.</p>
+    <p>Lembre-se: isso é uma inspiração, não uma regra. Seu estilo pode mudar e misturar referências sempre que quiser.</p>
+    <button class="btn btn-pink full-btn" id="quizDone" type="button">Explorar meu guarda-roupa →</button>
+  `;
+
+  document.getElementById("quizDone").addEventListener("click", () => {
+    quizDialog.close();
+    document.getElementById("guarda-roupa").scrollIntoView({ behavior: "smooth" });
+  });
+});
+
+// Menu mobile
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+function closeMenu() {
+  nav.classList.remove("open");
+  menuToggle.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Abrir menu");
+}
+
+menuToggle.addEventListener("click", () => {
+  const open = nav.classList.toggle("open");
+  menuToggle.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+});
+
+nav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", closeMenu);
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeMenu();
+  }
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 760) closeMenu();
+});
+
+// Destaque do menu conforme a seção visível
+const navLinks = [...document.querySelectorAll(".nav-link")];
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + entry.target.id
+          );
+        });
+      }
+    });
+  }, { rootMargin: "-35% 0px -55% 0px" });
+
+  ["inicio", "guarda-roupa", "montar-look", "stylist", "quiz", "espelho-amigo", "sobre"]
+    .forEach(id => {
+      const element = document.getElementById(id);
+      if (element) observer.observe(element);
+    });
+}
+
+// Inicialização
+renderPieces();
+renderSelection();
+renderSaved();
+</script>
+<div id="espelho" style="background:#fff0f5; padding:20px; border-radius:15px; margin:20px; text-align:center;">
+  <h2>🪞 Espelho Amigo</h2>
+  <p>Pergunta pra mim, amiga!</p>
+  <input id="pergunta" type="text" placeholder="Ex: o que vestir pra festa?" style="padding:10px; width:80%; border-radius:10px; border:1px solid #ccc;">
+  <br><br>
+  <button onclick="responderEspelho()" style="padding:10px 20px; border:none; background:#ff69b4; color:white; border-radius:10px; cursor:pointer;">Perguntar</button>
+  <p id="resposta" style="margin-top:15px; font-weight:bold;"></p>
+</div>
+
+<script>
+function responderEspelho() {
+  let texto = document.getElementById('pergunta').value.toLowerCase();
+  let resposta = document.getElementById('resposta');
+  if (texto.includes('festa')) {
+    resposta.innerText = "Amiga, vai de brilho! Um vestido + salto e você vai arrasar ✨";
+  } else if (texto.includes('frio')) {
+    resposta.innerText = "Tá frio? Bota um casaco por cima e uma bota, fica chique e quentinha!";
+  } else if (texto.includes('calor')) {
+    resposta.innerText = "Tá calor? Vai de vestidinho leve ou short + regatinha!";
+  } else if (texto.includes('escola') || texto.includes('trabalho')) {
+    resposta.innerText = "Pra escola/trabalho vai de calça jeans + blusinha básica, confortável e linda!";
+  } else {
+    resposta.innerText = "Hmm, amiga... Tenta me perguntar sobre festa, frio, calor ou escola!";
+  }
+}
+</script>
+</body>
+</html>
